@@ -1,5 +1,17 @@
 [
  {
+  "id": "5c95098198",
+  "slug": "el-gas-de-texas-cruza-hacia-mexico-a-un-ritmo-record-mientra-5c95098198",
+  "title": "El gas de Texas cruza hacia México a un ritmo récord mientras crece su dependencia de los gasoductos estadounidenses",
+  "summary": "Las exportaciones de gas de Texas a México a través de gasoductos alcanzaron un máximo histórico en el tercer trimestre de 2026. El gas natural está transformando el sector energético con influencia desde Estados Unidos hacia México. Bajo una aceleración silenciosa, también aumenta la dependencia de gasoductos para el suministro mexicano. Por tanto, vale la pena considerar: ¿qué tanto influye la aceleración del gas natural en la dependencia de los combustibles fósiles en una era energética renovable?",
+  "category": "Medio ambiente",
+  "image": "https://www.ecoportal.net/wp-content/uploads/2026/12/shutterstock_2752782353-1.jpg",
+  "img_tried": true,
+  "source": "Ecoportal",
+  "url": "https://www.ecoportal.net/energia/gas-de-texas-mexico-dependencia/",
+  "date": "2026-12-31T17:23:47+00:00"
+ },
+ {
   "id": "e985a75495",
   "slug": "la-estrategia-de-dominga-financiar-organizaciones-que-marcha-e985a75495",
   "title": "La estrategia de Dominga: financiar organizaciones que marchan a favor del proyecto minero",
@@ -48,6 +60,18 @@
   "date": "2026-12-31T16:00:00+00:00"
  },
  {
+  "id": "b4df55c1b4",
+  "slug": "disenan-un-ingenioso-tractor-electrico-con-piezas-de-bicicle-b4df55c1b4",
+  "title": "Diseñan un ingenioso tractor eléctrico con piezas de bicicletas y patinetes que elimina las malas hierbas sin herbicidas y comparten los planos para fabricarlo",
+  "summary": "Un ingenioso tractor eléctrico de 750 W fabricado con piezas de bicicletas y patinetes permite eliminar malas hierbas sin herbicidas. Incluye planos gratuitos.",
+  "category": "Cultura",
+  "image": "https://ecoinventos.com/wp-content/uploads/2026/12/weed-weasel-tractor-electrico-agricola-casero.jpg",
+  "img_tried": true,
+  "source": "EcoInventos",
+  "url": "https://ecoinventos.com/weed-weasel-tractor-electrico-agricola-casero/",
+  "date": "2026-12-31T15:59:48+00:00"
+ },
+ {
   "id": "ccf6a010fa",
   "slug": "un-condado-de-florida-quintuplica-su-capacidad-solar-y-prote-ccf6a010fa",
   "title": "Un condado de Florida quintuplica su capacidad solar y protege 3817 acres de tierras sensibles",
@@ -82,6 +106,42 @@
   "source": "Corresponsables",
   "url": "https://www.corresponsables.com/ods-3-salud-y-bienestar/clariane-espana-cierra-2026-con-nuevos-recursos-asistenciales-y-mas-de-7-600-profesionales-dedicados-al-cuidado/",
   "date": "2026-12-31T10:17:55+00:00"
+ },
+ {
+  "id": "7ec4e5fcb1",
+  "slug": "investigadores-espanoles-desarrollan-un-ingenioso-deshumidif-7ec4e5fcb1",
+  "title": "Investigadores españoles desarrollan un ingenioso deshumidificador impreso en 3D que aprovecha la cáscara de arroz y puede regenerarse con calor a solo 45 °C",
+  "summary": "La Universidad de Córdoba transforma residuos agrícolas en materiales desecantes capaces de reducir la humedad del aire aprovechando energía solar o calor residual industrial.",
+  "category": "Ciencia",
+  "image": "https://ecoinventos.com/wp-content/uploads/2026/12/Prototipo-de-deshumidificador-con-rueda-de-arroz.jpg",
+  "img_tried": true,
+  "source": "EcoInventos",
+  "url": "https://ecoinventos.com/deshumidificador-impresion-3d-cascara-arroz/",
+  "date": "2026-12-31T10:10:26+00:00"
+ },
+ {
+  "id": "def6247006",
+  "slug": "ganadera-estadounidense-inventa-una-maquina-hidraulica-que-t-def6247006",
+  "title": "Ganadera estadounidense inventa una máquina hidráulica que transforma el estiércol de vaca en más de 40 kilos de briquetas de combustible por hora",
+  "summary": "Una prensa hidráulica permite aprovechar los excedentes de estiércol ganadero y residuos vegetales para fabricar combustible sólido mediante compactación y secado solar.",
+  "category": "Medio ambiente",
+  "image": "https://ecoinventos.com/wp-content/uploads/2026/12/maquina-estiercol-vacas-briquetas-combustible-2.jpg",
+  "img_tried": true,
+  "source": "EcoInventos",
+  "url": "https://ecoinventos.com/maquina-estiercol-vacas-briquetas-combustible/",
+  "date": "2026-12-31T09:40:00+00:00"
+ },
+ {
+  "id": "974e86cd30",
+  "slug": "agricultores-franceses-disenan-una-ingeniosa-cama-agricola-q-974e86cd30",
+  "title": "Agricultores franceses diseñan una ingeniosa cama agrícola que permite sembrar, desherbar y recolectar tumbado, utilizando piezas de dos bicicletas recicladas",
+  "summary": "Una estructura móvil de tracción humana permite trabajar sobre los bancales sin permanecer arrodillado ni encorvado. Sus planos están disponibles para autoconstrucción.",
+  "category": "Comunidad",
+  "image": "https://ecoinventos.com/wp-content/uploads/2026/12/cama-agricola-trabajar-tumbado-bicicletas-recicladas.jpg",
+  "img_tried": true,
+  "source": "EcoInventos",
+  "url": "https://ecoinventos.com/cama-agricola-trabajar-tumbado-bicicletas-recicladas/",
+  "date": "2026-12-31T09:24:09+00:00"
  },
  {
   "id": "d4d01ef098",
@@ -5458,66 +5518,6 @@
   "source": "Corresponsables",
   "url": "https://www.corresponsables.com/actualidad/ecoener-lista-a-cdp-accion-climatica-pymes/",
   "date": "2026-12-16T08:54:29+00:00"
- },
- {
-  "id": "4e9d24f7d8",
-  "slug": "la-remediacion-ambiental-de-terrenos-contaminados-por-radiac-4e9d24f7d8",
-  "title": "La remediación ambiental de terrenos contaminados por radiación plantea un desafío global",
-  "summary": "Existe un método que permite recuperar terrenos contaminados por radiación nuclear o actividades industriales, llamado remediación ambiental. Cuando la radiación invade una zona, no necesariamente significa que toda el área quede inutilizable por completo; hay formas de revertir y restaurar el entorno, siempre que la radiación sea en cantidades controladas. La remediación ambiental como método de resiliencia de ecosistemas Un terreno contaminado por radiación no necesariamente debe terminar como zona abandonada.",
-  "category": "Medio ambiente",
-  "image": "https://www.ecoportal.net/wp-content/uploads/2026/12/kilian-karger-CTkLczb9HeA-unsplash-1.jpg",
-  "img_tried": true,
-  "source": "Ecoportal",
-  "url": "https://www.ecoportal.net/mundo/remediacion-ambiental-radiacion/",
-  "date": "2026-12-15T23:37:28+00:00"
- },
- {
-  "id": "5076d32998",
-  "slug": "los-mejores-reportajes-ambientales-de-chile-en-2026-de-la-po-5076d32998",
-  "title": "Los mejores reportajes ambientales de Chile en 2026: de la poca fiscalización a industrias del salmón y del litio al descubrimiento de una nueva especie de pulpo",
-  "summary": "El desbalance entre el fomento de la industria chilena y la inversión en protección ambiental sigue agudizándose. Este 2026, con la llegada al poder del presidente José Antonio Kast, la fiscalización de las salmoneras y del sector minero sigue debilitándose, al punto de que no han bastado las millonarias multas ni los engorrosos procesos judiciales para detener el daño ecológico. Pese a ello, también hubo noticias positivas como una nueva especie de pulpo que fue confirmada en aguas profundas, luego de años de estudios genéticos, morfológicos y una búsqueda en archivos. Estas son las historias que marcaron la cobertura ambiental de Mongabay Latam en Chile durante 2026.",
-  "category": "Ciencia",
-  "image": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/01/31203234/Pedernales.-Autor-Barinia-Montoya-7-768x512.jpeg",
-  "img_tried": true,
-  "source": "Mongabay Latam",
-  "url": "https://es.mongabay.com/2026/12/mejores-reportajes-ambientales-chile-2026-industrias-salmon-litio-descubrimiento-pulpo/",
-  "date": "2026-12-15T23:11:43.515246+00:00"
- },
- {
-  "id": "baf974a21e",
-  "slug": "los-mejores-reportajes-ambientales-de-colombia-2026-de-areas-baf974a21e",
-  "title": "Los mejores reportajes ambientales de Colombia 2026: de áreas protegidas cercadas por grupos armados a líderes indígenas que cuidan el bosque y preservan saberes",
-  "summary": "El control territorial de los grupos armados ilegales en Colombia crece continuamente. Durante 2026, las historias narradas explican cómo los pueblos indígenas y las áreas naturales protegidas siguen siendo altamente vulnerables a las nuevas formas de criminalidad de guerrillas, bandas criminales y disidentes de las Fuerzas Armadas Revolucionarias de Colombia (FARC), muchos de ellos convertidos en extorsionadores de la minería ilegal y de otros negocios ilícitos. A la par, el propio Estado colombiano permite nuevas construcciones en regiones que pondrían en riesgo a la biodiversidad que pretende defender y emite licencias que pueden dañar aún más los bosques.",
-  "category": "Ciencia",
-  "image": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/08/28185911/FOTO-2-Andres-Cardona-Caqueta-768x512.jpg",
-  "img_tried": true,
-  "source": "Mongabay Latam",
-  "url": "https://es.mongabay.com/2026/12/mejores-reportajes-ambientales-colombia-2026-areas-protegidas-grupos-armados-lideres-indigenas/",
-  "date": "2026-12-15T23:11:43.514805+00:00"
- },
- {
-  "id": "e71890fc12",
-  "slug": "fotos-plagiadas-y-hechas-con-ia-afectan-la-ciencia-ciudadana-e71890fc12",
-  "title": "Fotos plagiadas y hechas con IA afectan la ciencia ciudadana: el caso de INaturalist en Ecuador",
-  "summary": "iNaturalist es una herramienta de ciencia ciudadana que permite a cualquier persona con un celular registrar especies de plantas, animales u hongos y guardar la ubicación y la fecha. Los registros ayudan a mapear la biodiversidad global y hacer seguimiento de especies, incluidas las que están en riesgo y las invasoras. No obstante, el pasado 19 de noviembre aparecieron 8000 nuevas cuentas provenientes de Ecuador que subieron “una ola de falsas observaciones”, como se dijo en el foro de la plataforma, donde se discutió el suceso.",
-  "category": "Ciencia",
-  "image": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/12/15024644/Ranita-Listada-Scinax-ruber-en-Nangaritza-%C2%A9-Daniel-Hualpa-768x512.jpg",
-  "img_tried": true,
-  "source": "Mongabay Latam",
-  "url": "https://es.mongabay.com/2026/12/fotos-plagiadas-inteligencia-artificial-afectan-ciencia-ciudadana-inaturalist-ecuador/",
-  "date": "2026-12-15T23:11:43.514336+00:00"
- },
- {
-  "id": "8cd23eb344",
-  "slug": "pequenos-proyectos-comunitarios-ayudan-a-recuperar-los-arrec-8cd23eb344",
-  "title": "Pequeños proyectos comunitarios ayudan a recuperar los arrecifes de ostras perdidos en el mundo",
-  "summary": "Durante generaciones, las familias de Pointe-au-Chien, comunidad pesquera de la costa de Luisiana, trituraron conchas de ostras para mezclarlas con el barro de sus chozas de palmito. También las convirtieron en joyas, y comían ostras en abundancia. “Las ostras eran una parte enorme de la cultura de nuestra tribu”, dijo a Mongabay Jesse Billiot, concejal de la Tribu Indígena Pointe-au-Chien. “Y lo siguen siendo hoy”. Ahora la tribu devuelve las conchas al agua para no perder su tierra.",
-  "category": "Ciencia",
-  "image": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/12/15211303/Pequenos-proyectos-comunitarios-ayudan-a-devolver-a-la-vida-los-arrecifes-de-ostras-perdidos-en-el-mundo-768x512.jpg",
-  "img_tried": true,
-  "source": "Mongabay Latam",
-  "url": "https://es.mongabay.com/short-article/2026/12/proyectos-comunitarios-recuperar-arrecifes-ostras/",
-  "date": "2026-12-15T23:11:43.513120+00:00"
  },
  {
   "id": "b6023d4083",
